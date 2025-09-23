@@ -78,6 +78,3 @@ API Security Scanner is a Python web project built with FastAPI that enables use
 3. Use Swagger UI:  
    Visit `http://127.0.0.1:8000/docs` to submit URLs and review scan reports.
 
-[7](https://www.makeareadme.com)
-[8](https://www.youtube.com/watch?v=aSdVU9-SxH4)
-[9](https://gitlab.com/juanesquintero/fastapi-template)
